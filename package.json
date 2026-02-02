@@ -1,0 +1,50 @@
+{
+  "name": "@yemirhan/bottom-tab-bar-height",
+  "version": "1.0.0",
+  "description": "Expo module that returns native bottom tab bar heights in pixels on iOS and Android",
+  "main": "build/index.js",
+  "types": "build/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf build",
+    "prepublishOnly": "npm run clean && npm run build"
+  },
+  "keywords": [
+    "react-native",
+    "expo",
+    "expo-module",
+    "bottom-tab-bar",
+    "tab-bar-height",
+    "expo-router"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yemirhan/bottom-tab-bar-height.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yemirhan/bottom-tab-bar-height/issues"
+  },
+  "author": "yemirhan",
+  "license": "MIT",
+  "homepage": "https://github.com/yemirhan/bottom-tab-bar-height#readme",
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "build",
+    "src",
+    "ios",
+    "android",
+    "expo-module.config.json"
+  ],
+  "peerDependencies": {
+    "expo": "*",
+    "react": "*",
+    "react-native": "*"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.10",
+    "expo-modules-core": "^2.0.0",
+    "typescript": "^5.0.0"
+  }
+}
