@@ -58,17 +58,24 @@ android {
 }
 
 repositories {
+  google()
   mavenCentral()
 }
 
 dependencies {
   implementation project(':expo-modules-core')
   implementation "org.jetbrains.kotlin:kotlin-stdlib-jdk7:${getKotlinVersion()}"
+  implementation "com.google.android.material:material:${getMaterialVersion()}"
 }
 
 def getKotlinVersion() {
   def kotlin_version = rootProject.ext.has("kotlinVersion") ? rootProject.ext.get("kotlinVersion") : project.properties['kotlinVersion']
   return kotlin_version ?: "1.9.24"
+}
+
+def getMaterialVersion() {
+  def material_version = rootProject.ext.has("materialVersion") ? rootProject.ext.get("materialVersion") : project.properties['materialVersion']
+  return material_version ?: "1.12.0"
 }
 
 def safeExtGet(String name, Object fallback) {
