@@ -1,6 +1,6 @@
 {
   "name": "@yemirhan/bottom-tab-bar-height",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Expo module that returns native bottom tab bar heights in pixels on iOS and Android",
   "main": "build/index.js",
   "types": "build/index.d.ts",
